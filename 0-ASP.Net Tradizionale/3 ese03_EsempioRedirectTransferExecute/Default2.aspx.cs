@@ -13,10 +13,13 @@ public partial class Default2 : System.Web.UI.Page
         id = Request.QueryString["ID"];
         if (id == "Execute") {
             //Codice di controllo del login
+            TextBox tNome = (TextBox)PreviousPage.FindControl("name");
+            string nome = tNome.Text;
             HttpCookie cookLogin = new HttpCookie("login");
             cookLogin.Value = "Login OK1";
             cookLogin.Expires = DateTime.Today.AddDays(1);
             Response.Cookies.Add(cookLogin);
+            Context.Items["login"] = "Login OK1";
         }
         else
         {

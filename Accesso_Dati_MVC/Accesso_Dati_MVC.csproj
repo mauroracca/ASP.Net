@@ -98,6 +98,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="Controllers\BaseController.cs" />
     <Compile Include="Controllers\ClassiController.cs" />
     <Compile Include="Controllers\StudentiController.cs" />
     <Compile Include="default.aspx.cs">

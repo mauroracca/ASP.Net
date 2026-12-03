@@ -25,7 +25,7 @@ public partial class _Default : System.Web.UI.Page
     }   
     protected void btnTransfer_Click(object sender, EventArgs e)
     {
-        Server.Transfer("Default2.aspx?ID=Transfer");
+        Server.Transfer("Default2.aspx?ID=Transfer");  // stoppa qua l'esecuzione del codice sulla pagina
         Server.Transfer("https://www.html.it");
         Response.Redirect("Default3.aspx");
     }
@@ -33,15 +33,13 @@ public partial class _Default : System.Web.UI.Page
     {
         Server.Execute("Default2.aspx?ID=Execute");
         //Server.Execute("Default3.aspx");
-        if (Request.Cookies["login"] != null)
-        {
-            if (Request.Cookies["login"].Value == "Login OK")
-            {
-                Response.Redirect("Default3.aspx");
-            }
-            else
+        //if (Request.Cookies["login"] != null)
+        //{
+        //    if (Request.Cookies["login"].Value == "Login OK")
+        if((string)Context.Items["login"] == "Login OK")
+            Response.Redirect("Default3.aspx");
+        else
                 lblUser.Text = "Login Errato";
-        }
     }
 
     protected void btnAccedi_Click(object sender, EventArgs e)

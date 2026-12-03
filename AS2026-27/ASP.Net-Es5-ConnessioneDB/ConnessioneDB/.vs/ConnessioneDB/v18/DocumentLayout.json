@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mauro\\Desktop\\Training\\ASP.Net\\AS2026-27\\ASP.Net-Es5-ConnessioneDB\\ConnessioneDB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{057C0DD1-8057-46A0-9938-63E7F3C5ED59}|ConnessioneDB.csproj|c:\\users\\mauro\\desktop\\training\\asp.net\\as2026-27\\asp.net-es5-connessionedb\\connessionedb\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{057C0DD1-8057-46A0-9938-63E7F3C5ED59}|ConnessioneDB.csproj|solutionrelative:default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{057C0DD1-8057-46A0-9938-63E7F3C5ED59}|ConnessioneDB.csproj|C:\\Users\\mauro\\Desktop\\Training\\ASP.Net\\AS2026-27\\ASP.Net-Es5-ConnessioneDB\\ConnessioneDB\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{057C0DD1-8057-46A0-9938-63E7F3C5ED59}|ConnessioneDB.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{057C0DD1-8057-46A0-9938-63E7F3C5ED59}|ConnessioneDB.csproj|c:\\users\\mauro\\desktop\\training\\asp.net\\as2026-27\\asp.net-es5-connessionedb\\connessionedb\\models\\studentimodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{057C0DD1-8057-46A0-9938-63E7F3C5ED59}|ConnessioneDB.csproj|solutionrelative:models\\studentimodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_MAURO.RACCA_DESKTOP_5DINFO_2627_ASP.NET_ES5_CONNESSIONEDB_CONNESSIONEDB_APP_DATA_DBPROVA.MDF/True/SqlTable/dbo.alunni.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\mauro\\Desktop\\Training\\ASP.Net\\AS2026-27\\ASP.Net-Es5-ConnessioneDB\\ConnessioneDB\\Default.aspx",
+              "RelativeDocumentMoniker": "Default.aspx",
+              "ToolTip": "C:\\Users\\mauro\\Desktop\\Training\\ASP.Net\\AS2026-27\\ASP.Net-Es5-ConnessioneDB\\ConnessioneDB\\Default.aspx",
+              "RelativeToolTip": "Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-16T15:59:36.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentiModel.cs",
+              "DocumentMoniker": "C:\\Users\\mauro\\Desktop\\Training\\ASP.Net\\AS2026-27\\ASP.Net-Es5-ConnessioneDB\\ConnessioneDB\\Models\\StudentiModel.cs",
+              "RelativeDocumentMoniker": "Models\\StudentiModel.cs",
+              "ToolTip": "C:\\Users\\mauro\\Desktop\\Training\\ASP.Net\\AS2026-27\\ASP.Net-Es5-ConnessioneDB\\ConnessioneDB\\Models\\StudentiModel.cs",
+              "RelativeToolTip": "Models\\StudentiModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T15:58:34.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\mauro\\Desktop\\Training\\ASP.Net\\AS2026-27\\ASP.Net-Es5-ConnessioneDB\\ConnessioneDB\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\mauro\\Desktop\\Training\\ASP.Net\\AS2026-27\\ASP.Net-Es5-ConnessioneDB\\ConnessioneDB\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-11-16T15:58:34.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dbo.alunni.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_MAURO.RACCA_DESKTOP_5DINFO_2627_ASP.NET_ES5_CONNESSIONEDB_CONNESSIONEDB_APP_DATA_DBPROVA.MDF/True/SqlTable/dbo.alunni.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_MAURO.RACCA_DESKTOP_5DINFO_2627_ASP.NET_ES5_CONNESSIONEDB_CONNESSIONEDB_APP_DATA_DBPROVA.MDF/True/SqlTable/dbo.alunni.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-11-16T15:58:34.333Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

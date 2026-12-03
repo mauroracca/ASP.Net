@@ -73,6 +73,7 @@ namespace Accesso_Dati_MVC
             int riga=tabUser.SelectedIndex;
             string codice = tabUser.Rows[riga].Cells[1].Text.Trim();
             StudentiModel st=new StudentiModel();
+            string mat = tabUser.Rows[riga].Cells[2].Text.Trim();
 
             st = stCTRL.getStudente(Convert.ToInt32(codice));
 
